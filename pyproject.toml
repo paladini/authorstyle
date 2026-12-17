@@ -39,7 +39,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-embeddings = ["sentence-transformers>=5.7.0"]
+embeddings = ["sentence-transformers>=6.3.0"]
 nlp = ["spacy>=3.7"]
 dev = ["pytest>=9.1.1", "ruff>=0.16.2"]
 
